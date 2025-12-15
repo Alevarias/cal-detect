@@ -1,6 +1,6 @@
 ## Requirements
 
-- Python 3.x
+- Python 3.10.11
 
 ## Installation
 
