@@ -1,0 +1,3 @@
+mediapipe_pose_intro.py
+data/raw_videos/*
+!data/raw_videos/.gitkeep
